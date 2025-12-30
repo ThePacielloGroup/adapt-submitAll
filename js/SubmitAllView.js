@@ -71,6 +71,7 @@ export default class SubmitAllView extends Backbone.View {
       return;
     }
     view.$el.on('click.submitAll', this.onInteraction);
+    view.$el.find('input').on('keydown.submitAll', this.onInteraction);
   }
 
   onInteraction() {
